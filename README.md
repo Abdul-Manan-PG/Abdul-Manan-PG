@@ -28,7 +28,7 @@ I focus on backend architecture, systems programming, and full-stack development
 ### 🍽️ MessPro: Hostel & Mess Management Platform
 *MERN stack · VPS deployment · System design · Co-founded startup*
  
-A full-stack platform for residential hostel management, grown from a personal side project into a part-time startup. I lead product architecture and own system design across backend, frontend, and infrastructure, and I run the production server myself (deployment, configuration, security).
+A full-stack platform for residential hostel management, grown from a personal side project into a part-time startup. I lead team of two(me and my partner) from product architecture to system design across backend, frontend, and infrastructure.
  
 **Impact:** 600+ active users across 2 operating hostels, including Hostel A of the UET KSK campus.
  
